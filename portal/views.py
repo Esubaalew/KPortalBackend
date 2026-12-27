@@ -20,7 +20,7 @@ from .serializers import CustomUserSerializer, ResourceSerializer, UserSerialize
     PasswordResetRequestSerializer, LanguageSerializer, TopUsersSerializer, TopLanguagesSerializer, \
     LanguageProportionSerializer
 from rest_framework import viewsets, status, generics, permissions
-from PyPDF2 import PdfReader
+from pypdf import PdfReader
 from .models import Resource, CustomUser, Like, Comment, Follow, Language
 import os
 from docx import Document
